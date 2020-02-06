@@ -24,7 +24,8 @@
 * Hidden 
 
 
-[Design](Design.md)
+[[Design|Design]]
 
-[Materials](Materials/MaterialsList.md)
+[[Materials|MaterialsList]]
+
 
