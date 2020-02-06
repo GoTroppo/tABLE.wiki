@@ -10,6 +10,7 @@
 * Phone dialer
 * Speakers
 * Individual temp sensors (coffee) - tells you it's going cold!
+* Flashing indicator
 
 ## Concept Videos ##
 * https://youtu.be/UhYu0k2woRM
