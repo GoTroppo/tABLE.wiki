@@ -12,7 +12,7 @@
 * Individual temp sensors (coffee) - tells you it's going cold!
 * Flashing indicator
 
-## Concept Videos ##
+## Concepts ##
 * https://youtu.be/UhYu0k2woRM
   * https://youtu.be/c6TsL_2Fo8I
   * https://youtu.be/QHg4hv19ib8
