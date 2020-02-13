@@ -17,6 +17,7 @@
   * https://youtu.be/c6TsL_2Fo8I
   * https://youtu.be/QHg4hv19ib8
   * https://youtu.be/QnvircC22hU
+  * https://youtu.be/90n8cZJcFaU
 * https://github.com/thehookup/Holiday_LEDs_2.0/
 
 ## Build Requirements ##
