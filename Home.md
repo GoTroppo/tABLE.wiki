@@ -12,6 +12,8 @@
 * Individual temp sensors (coffee) - tells you it's going cold!
 * Flashing indicator
 
+[[Thoughts-and-ideas|Thoughts-and-ideas]]
+
 ## Concepts ##
 * [How To Control WS2812B Individually Addressable LEDs using Arduino](https://youtu.be/UhYu0k2woRM)
 * [17 Amazing Gadgets from Aliexpress](https://youtu.be/c6TsL_2Fo8I)
