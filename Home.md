@@ -13,7 +13,7 @@
 * Flashing indicator
 
 ## Concepts ##
-* https://youtu.be/UhYu0k2woRM
+* [https://youtu.be/UhYu0k2woRM](How To Control WS2812B Individually Addressable LEDs using Arduino)
   * https://youtu.be/c6TsL_2Fo8I
   * https://youtu.be/QHg4hv19ib8
   * https://youtu.be/QnvircC22hU
