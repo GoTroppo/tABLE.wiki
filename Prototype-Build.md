@@ -1,7 +1,7 @@
-https://learn.adafruit.com/neopixels-on-raspberry-pi/overview
-https://pinout.xyz/pinout/pin12_gpio18
-https://www.jaycar.com.au/raspberry-pi-gpio-breakout-lead-and-header-for-breadboard/p/XC9042
-https://www.jaycar.com.au/clear-acrylic-enclosure-for-raspberry-pi-with-gpio-access/p/XC9004
+* https://learn.adafruit.com/neopixels-on-raspberry-pi/overview
+* https://pinout.xyz/pinout/pin12_gpio18
+* https://www.jaycar.com.au/raspberry-pi-gpio-breakout-lead-and-header-for-breadboard/p/XC9042
+* https://www.jaycar.com.au/clear-acrylic-enclosure-for-raspberry-pi-with-gpio-access/p/XC9004
 
 # Hardware List
 * Controller:
