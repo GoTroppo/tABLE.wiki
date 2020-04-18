@@ -9,11 +9,11 @@
     * Power Supply via External Power Source (via Xmm Socket)
   * [[Jaycar CAT.NO: XC4486 $4.95|https://www.jaycar.com.au/arduino-compatible-logic-level-converter-module/p/XC4486]]
     * Arduino Compatible Logic Level Converter Module (3.3V to 5V)
-* External Power Supply
+* External Power Supply:
   * [[Jaycar CAT.NO: MP3842 $159.00|https://www.jaycar.com.au/0-36vdc-0-5a-slimline-80w-lab-power-supply/p/MP3842]]
     * Powertech Plus Model MP-3842 0-36VDC 0-5A Slimline 80W Lab Power Supply
     * Banana Plugs with Alligator Clips Supplied
 # Raspberry Pi Setup
-* NOOBs v
+* NOOBs v3.3
 # Breadboard Schematics
 
