@@ -1,6 +1,8 @@
 # Hardware List
 * Controller:
   * Raspberry Pi (3 Model B+)
+  * [[Jaycar CAT.NO: XC9030 $24.95|https://www.jaycar.com.au/16gb-noobs-sd-card-for-raspberry-pi/p/XC9030]]
+    * NOOBs v3.3
 * Electronics:
   * [[Jaycar CAT.NO: PB8819 $19.95|https://www.jaycar.com.au/solderless-breadboard-with-power-and-i-o-breakout-board/p/PB8819]]
     * Solderless Breadboard with Power and I/O Breakout Board
@@ -10,6 +12,6 @@
     * Powertech Plus Model MP-3842 0-36VDC 0-5A Slimline 80W Lab Power Supply
     * Banana Plugs with Alligator Clips Supplied
 # Raspberry Pi Setup
-
+* NOOBs v
 # Breadboard Schematics
 
