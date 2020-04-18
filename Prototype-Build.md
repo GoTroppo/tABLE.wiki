@@ -15,6 +15,8 @@
     * Banana Plugs with Alligator Clips Supplied
 # Raspberry Pi Setup
 * Base Install using NOOBs v3.3
+  * Add WiFi Access
+  * Add SSH Access
 * Update Run
 ```
 sudo apt update
