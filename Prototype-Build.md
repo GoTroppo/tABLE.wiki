@@ -1,17 +1,17 @@
 # Hardware List
 * Controller:
   * Raspberry Pi (3 Model B+)
-  * [[Jaycar CAT.NO: XC9030 $24.95|https://www.jaycar.com.au/16gb-noobs-sd-card-for-raspberry-pi/p/XC9030]]
     * NOOBs v3.3
+      * [[Jaycar CAT.NO: XC9030 $24.95|https://www.jaycar.com.au/16gb-noobs-sd-card-for-raspberry-pi/p/XC9030]]
 * Electronics:
-  * [[Jaycar CAT.NO: PB8819 $19.95|https://www.jaycar.com.au/solderless-breadboard-with-power-and-i-o-breakout-board/p/PB8819]]
-    * Solderless Breadboard with Power and I/O Breakout Board
+  * Solderless Breadboard with Power and I/O Breakout Board
+    * [[Jaycar CAT.NO: PB8819 $19.95|https://www.jaycar.com.au/solderless-breadboard-with-power-and-i-o-breakout-board/p/PB8819]]
     * Power Supply via External Power Source (via Xmm Socket)
-  * [[Jaycar CAT.NO: XC4486 $4.95|https://www.jaycar.com.au/arduino-compatible-logic-level-converter-module/p/XC4486]]
-    * Arduino Compatible Logic Level Converter Module (3.3V to 5V)
+  * Arduino Compatible Logic Level Converter Module (3.3V to 5V)
+    * [[Jaycar CAT.NO: XC4486 $4.95|https://www.jaycar.com.au/arduino-compatible-logic-level-converter-module/p/XC4486]]
 * External Power Supply:
-  * [[Jaycar CAT.NO: MP3842 $159.00|https://www.jaycar.com.au/0-36vdc-0-5a-slimline-80w-lab-power-supply/p/MP3842]]
-    * Powertech Plus Model MP-3842 0-36VDC 0-5A Slimline 80W Lab Power Supply
+  * Powertech Plus Model MP-3842 0-36VDC 0-5A Slimline 80W Lab Power Supply
+    * [[Jaycar CAT.NO: MP3842 $159.00|https://www.jaycar.com.au/0-36vdc-0-5a-slimline-80w-lab-power-supply/p/MP3842]]
     * Banana Plugs with Alligator Clips Supplied
 # Raspberry Pi Setup
 * NOOBs v3.3
