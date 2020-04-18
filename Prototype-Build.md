@@ -19,5 +19,25 @@
 ```
 sudo apt update
 ```
+* Install Software
+  * GIT
+```
+sudo apt install git
+```
+   * Python 3
+```
+sudo apt-get install python3-pip
+sudo apt-get install python3
+```
+ * Install Python Modules
+# Configure PI
+```
+sudo raspi-config
+```
+* 5 Interfacing Options
+  * P2 SSH
+  * P3 VNC
+  * P4 SPI
+  * P5 I2C
 # Breadboard Schematics
 
