@@ -8,6 +8,8 @@
       * Monitor (with HDMI Port)
       * Keyboard & Mouse
 * Electronics:
+  * Duinotech RGB LED Circular Board
+    * [[Jaycar CAT.NO: XC4385 $17.95|https://www.jaycar.com.au/duinotech-rgb-led-circular-board/p/XC4385]]
   * Solderless Breadboard with Power and I/O Breakout Board
     * [[Jaycar CAT.NO: PB8819 $19.95|https://www.jaycar.com.au/solderless-breadboard-with-power-and-i-o-breakout-board/p/PB8819]]
     * Power Supply via External Power Source (via Xmm Socket)
