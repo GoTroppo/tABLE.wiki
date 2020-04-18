@@ -3,6 +3,10 @@
   * Raspberry Pi (3 Model B+)
     * NOOBs v3.3
       * [[Jaycar CAT.NO: XC9030 $24.95|https://www.jaycar.com.au/16gb-noobs-sd-card-for-raspberry-pi/p/XC9030]]
+    * For Initial Setup (once configured, this is optional):
+      * HDMI Cable
+      * Monitor (with HDMI Port)
+      * Keyboard & Mouse
 * Electronics:
   * Solderless Breadboard with Power and I/O Breakout Board
     * [[Jaycar CAT.NO: PB8819 $19.95|https://www.jaycar.com.au/solderless-breadboard-with-power-and-i-o-breakout-board/p/PB8819]]
