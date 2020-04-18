@@ -6,7 +6,8 @@
     * For Initial Setup (once configured, this is optional):
       * HDMI Cable
       * Monitor (with HDMI Port)
-      * Keyboard & Mouse
+      * Keyboard & Mouse (any will do, but I used a cheap Logitech Wireless Combo):
+        * [[Logitech MK220|https://www.logitech.com/en-au/product/wireless-combo-mk220?crid=1759]]
 * Electronics:
   * Duinotech RGB LED Circular Board
     * [[Jaycar CAT.NO: XC4385 $17.95|https://www.jaycar.com.au/duinotech-rgb-led-circular-board/p/XC4385]]
