@@ -14,6 +14,8 @@
     * [[Jaycar CAT.NO: MP3842 $159.00|https://www.jaycar.com.au/0-36vdc-0-5a-slimline-80w-lab-power-supply/p/MP3842]]
     * Banana Plugs with Alligator Clips Supplied
 # Raspberry Pi Setup
-* NOOBs v3.3
+* Base Install using NOOBs v3.3
+* Update Run
+`sudo apt update`
 # Breadboard Schematics
 
