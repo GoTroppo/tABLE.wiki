@@ -1,7 +1,10 @@
 # Hardware List
-* Raspberry Pi (3 Model B+)
-* Solderless Breadboard with Power and I/O Breakout Board ([[Jaycar CAT.NO: PB8819 $19.95|https://www.jaycar.com.au/solderless-breadboard-with-power-and-i-o-breakout-board/p/PB8819]])
-* External Power Supply (Powertech Plus MP-3842)
+* Controller:
+  * Raspberry Pi (3 Model B+)
+* Breadboard
+  * Solderless Breadboard with Power and I/O Breakout Board ([[Jaycar CAT.NO: PB8819 $19.95|https://www.jaycar.com.au/solderless-breadboard-with-power-and-i-o-breakout-board/p/PB8819]])
+* External Power Supply
+  * Powertech Plus Model MP-3842 0-36VDC 0-5A Slimline 80W Lab Power Supply (Jaycar CAT.NO: MP3842 $159.00|https://www.jaycar.com.au/0-36vdc-0-5a-slimline-80w-lab-power-supply/p/MP3842]]
 # Raspberry Pi Setup
 
 # Breadboard Schematics
