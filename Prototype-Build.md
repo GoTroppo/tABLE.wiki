@@ -16,6 +16,8 @@
 # Raspberry Pi Setup
 * Base Install using NOOBs v3.3
 * Update Run
-`sudo apt update`
+```
+sudo apt update
+```
 # Breadboard Schematics
 
