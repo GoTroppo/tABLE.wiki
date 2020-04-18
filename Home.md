@@ -34,6 +34,6 @@
 
 [[Materials|MaterialsList]]
 
-[[Prototype Build|PrototypeBuild]]
+[[Prototype-Build|Prototype Build]]
 
 
