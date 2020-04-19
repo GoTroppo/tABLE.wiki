@@ -44,6 +44,9 @@ sudo apt-get install python3-pip
 sudo apt-get install python3
 ```
  * Install Python Modules
+```
+sudo pip3 install board python-dotenv pyyaml rpi_ws281x adafruit-circuitpython-neopixel
+```
 # Configure PI
 ```
 sudo raspi-config
