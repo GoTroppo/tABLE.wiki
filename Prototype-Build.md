@@ -2,6 +2,8 @@
 * https://pinout.xyz/pinout/pin12_gpio18
 * https://www.jaycar.com.au/raspberry-pi-gpio-breakout-lead-and-header-for-breadboard/p/XC9042
 * https://www.jaycar.com.au/clear-acrylic-enclosure-for-raspberry-pi-with-gpio-access/p/XC9004
+* https://www.jaycar.com.au/digital-temperature-sensor-module/p/XC3700
+* https://www.circuitbasics.com/raspberry-pi-ds18b20-temperature-sensor-tutorial/
 
 # Hardware List
 * Controller:
